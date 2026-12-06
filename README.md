@@ -4,6 +4,18 @@
 
 ---
 
+## Download & Open Application (`.zip`)
+
+### Windows Portable App (No Node.js Required)
+1. **Download ZIP**: [**CHROMIX-Windows-Portable.zip**](https://github.com/satyamkori/project---chromix/releases/download/v1.0.0/CHROMIX-Windows-Portable.zip) *(from [Releases v1.0.0](https://github.com/satyamkori/project---chromix/releases/tag/v1.0.0))*
+2. Extract `CHROMIX-Windows-Portable.zip` to any folder.
+3. Double-click **`CHROMIX.exe`** to open and run the browser immediately.
+
+### Full Source Code (`.zip`)
+- **Download Source ZIP**: [**project---chromix-main.zip**](https://github.com/satyamkori/project---chromix/archive/refs/heads/main.zip)
+
+---
+
 ## Key Features
 
 ### Core Browser
