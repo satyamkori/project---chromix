@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "CHROMIX Reading Enhancer",
+  "version": "1.0.0",
+  "description": "Adds subtle keyboard-accessible page reading metrics and smooth scroll behavior across websites.",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
